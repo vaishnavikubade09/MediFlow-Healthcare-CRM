@@ -390,6 +390,37 @@ sf apex run --file scripts/apex/cleanup-showcase-data.apex --target-org healthca
 
 ---
 
+## 📸 Screenshots
+
+### Support Overview Dashboard
+![Support Overview dashboard](docs/images/dashboard.png)
+
+### Data Model (Schema Builder)
+![Patient, Appointment, Billing and Case relationships](docs/images/schema-builder.png)
+
+### Patient Record
+![Patient with related appointments, bills and cases](docs/images/patient-record.png)
+
+### Case Classification Flow
+![Record-triggered flow that classifies incoming cases](docs/images/flow.png)
+
+### Case Record Detail
+![Case Record](docs/images/case.png)
+
+### Patient Self-Service Portal
+![Experience Cloud patient portal](docs/images/portal.png)
+
+### Knowledge Article
+![Published knowledge article](docs/images/article.png)
+
+### Web Chat – Bot
+![Einstein bot answering a patient](docs/images/chat.png)
+
+### Web Chat – Live Agent Handoff
+![Conversation transferred to a live agent](docs/images/chat-agent.png)
+
+---
+
 ## 📖 What I Learned
 
 - Designing a data model with the right mix of **lookup and master-detail** relationships.

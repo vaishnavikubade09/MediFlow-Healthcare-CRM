@@ -29,8 +29,9 @@ automatically classified, routed to the right department, worked by an agent in 
 13. [How to Deploy](#-how-to-deploy)
 14. [Optional Demo Data](#-optional-demo-data)
 15. [Tech Stack](#-tech-stack)
-16. [What I Learned](#-what-i-learned)
-17. [Future Enhancements](#-future-enhancements)
+16. [Screenshots](#-screenshots)
+17. [What I Learned](#-what-i-learned)
+18. [Future Enhancements](#-future-enhancements)
 
 ---
 
